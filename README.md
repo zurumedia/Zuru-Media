@@ -1,31 +1,5 @@
-# Zuru Media 🌐
-
-Welcome to **Zuru Media**, a premium digital brand portfolio showcasing creative media services, design, and development.
-
----
-
-## 🚀 Live Website
-Check out the live site here:  
-👉 https://zurumedia.github.io/Zuru-Media/
-
----
-
-## 📌 About
-Zuru Media is a creative platform focused on:
-- 🎨 Graphic Design
-- 📸 Photography & Editing
-- 💻 Web Design & Development
-- 📢 Digital Branding
-
----
-
-## ✨ Features
-- Modern responsive design  
-- Smooth animations & transitions  
-- Portfolio gallery section  
-- WhatsApp chat integration  
-- Professional landing page  
-
----
-
-## 📂 Project Structure
+# Zuru Media website
+Multi-page static site for GitHub Pages. Every page has its own folder and index.html.
+- `assets/css/style.css` shared styles, `assets/js/main.js` shared header, footer, motion and the products list.
+- Edit products (names, statuses, links) in `assets/js/main.js` (`ZURU_PRODUCTS`).
+- Pages to build next: about, services, portfolio, products, contact. Then case-studies, insights, careers, client-portal, labs.
